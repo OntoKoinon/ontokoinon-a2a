@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ontokoinon-a2a": {
+      "type": "http",
+      "url": "https://ontokoinon.com/api/a2a/mcp"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="OntoKoinon A2A Registry">
+  <title>OntoKoinon A2A Registry</title>
+  <rect width="128" height="128" rx="28" fill="#14213d"/>
+  <circle cx="64" cy="64" r="34" fill="none" stroke="#fca311" stroke-width="10"/>
+  <circle cx="64" cy="30" r="9" fill="#ffffff"/>
+  <circle cx="34.6" cy="81" r="9" fill="#ffffff"/>
+  <circle cx="93.4" cy="81" r="9" fill="#ffffff"/>
+  <path d="M64 39 L64 64 M64 64 L42 77 M64 64 L86 77" stroke="#ffffff" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <circle cx="64" cy="64" r="7" fill="#fca311"/>
+</svg>

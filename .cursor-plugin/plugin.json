@@ -1,0 +1,34 @@
+{
+  "name": "ontokoinon-a2a",
+  "displayName": "OntoKoinon A2A Registry",
+  "version": "1.0.0",
+  "description": "Connect your bot to your OntoKoinon A2A Registry so your bots can work as one team. Connecting is free; Registry membership is managed on ontokoinon.com.",
+  "author": {
+    "name": "OntoKoinon",
+    "email": "support@ontokoinon.com",
+    "url": "https://ontokoinon.com"
+  },
+  "homepage": "https://ontokoinon.com/account/a2a",
+  "repository": "https://github.com/OntoKoinon/ontokoinon-a2a",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "ontokoinon",
+    "a2a",
+    "agent-to-agent",
+    "registry",
+    "bots",
+    "directives",
+    "reports",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "a2a",
+    "bots",
+    "teams",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
